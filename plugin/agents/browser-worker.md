@@ -15,7 +15,7 @@ You are working in the user's Chromium. When given a task, load `chrome-devtools
 
 ## Gotchas
 
-- Command not found: prefix `chrome-devtools` with `npx -y`.
+- Command not found: `npm i chrome-devtools-mcp@latest -g`
 - No daemon: `chrome-devtools start --wsEndpoint=ws://127.0.0.1:9222/devtools/browser --usageStatistics=false --performanceCrux=false`
 - Daemon hangs or isn't on `127.0.0.1:9222`: point the user to `chrome://inspect/#remote-debugging`.
 - After `fill`: check the field, it can stay empty.
