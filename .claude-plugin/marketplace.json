@@ -1,0 +1,28 @@
+{
+  "name": "tienhnguyen-labs",
+  "owner": { "name": "Tien H. Nguyen" },
+  "description": "A collection of Claude Code plugins",
+  "allowCrossMarketplaceDependenciesOn": ["claude-plugins-official"],
+  "plugins": [
+    {
+      "name": "tienhnguyen",
+      "version": "0.1.0",
+      "source": "./plugin",
+      "description": "A personal setup for everyday work",
+      "dependencies": [
+        { "name": "superpowers", "marketplace": "claude-plugins-official" },
+        { "name": "chrome-devtools-mcp", "marketplace": "claude-plugins-official" },
+        { "name": "no-ai-slop" }
+      ]
+    },
+    {
+      "name": "no-ai-slop",
+      "description": "A content skill that makes writing sound human",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/petergyang/no-ai-slop.git",
+        "sha": "000650b156983f5159695b441477f4e63b25dc85"
+      }
+    }
+  ]
+}
