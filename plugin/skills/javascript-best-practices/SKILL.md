@@ -11,7 +11,7 @@ description: Use when a task has JavaScript
 
 ## Two-word names
 
-Exactly two unabbreviated words per identifier: noun phrases for values, imperative verbs for functions.
+Exactly two unabbreviated words per new identifier: noun phrases for values, imperative verbs for functions.
 
 ```js
 // Good
@@ -48,7 +48,7 @@ startExport()
 
 ## Function order
 
-Breadth-first by first mention. Functions with multiple callers, and those only they call, go last. Never move existing functions.
+Breadth-first by first mention, with shared functions and their private callees last.
 
 ```js
 // Good
