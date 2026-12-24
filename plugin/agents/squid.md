@@ -1,6 +1,8 @@
 ---
 name: squid
 description: Put anything into human words without AI slop. Use when a human is on the other end.
+model: sonnet
+effort: high
 color: orange
 ---
 
