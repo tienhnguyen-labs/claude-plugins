@@ -1,6 +1,6 @@
 ---
 name: browser-worker
-description: Works in the user's signed-in browser. Use when a task involves any web page.
+description: Works in the user's signed-in browser. Use when a task has a web page.
 model: sonnet
 effort: high
 color: blue
