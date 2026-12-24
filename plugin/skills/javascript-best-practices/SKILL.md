@@ -6,13 +6,12 @@ description: Use when a task has JavaScript
 # JavaScript Best Practices
 
 - [Two-word names](#two-word-names)
-- [Existing code](#existing-code)
 - [File order](#file-order)
 - [Function order](#function-order)
 
 ## Two-word names
 
-Give every name you choose exactly two whole words in camelCase, constants and parameters too. Classes use PascalCase. Name data with a noun phrase and start function names with a verb.
+Exactly two unabbreviated words per identifier: noun phrases for values, imperative verbs for functions.
 
 ```js
 // Good
@@ -24,21 +23,9 @@ const RETRIES = 3
 function price(o) {}
 ```
 
-## Existing code
-
-Keep names that already exist or that an API sets, because stored data and callers may depend on them. Leave existing functions where they are, and place only new ones by the rules below.
-
-```js
-// Good
-const phoneNumber = savedUser.phone
-
-// Bad: stored users only have `phone`
-const phoneNumber = savedUser.phoneNumber
-```
-
 ## File order
 
-Order a file as imports, top-level variables, top-level code, then functions. Write named functions as `function` declarations, because a `const` arrow function can't be called above its own line.
+Imports, module bindings, side effects, then hoisted functions.
 
 ```js
 // Good
@@ -61,7 +48,7 @@ startExport()
 
 ## Function order
 
-Write functions in the order their names first appear from the top of the file. A function with two or more callers is shared. Put shared functions, and any function only they use, last in that same order.
+Breadth-first by first mention. Functions with multiple callers, and those only they call, go last. Never move existing functions.
 
 ```js
 // Good
