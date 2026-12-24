@@ -2,7 +2,7 @@
 name: browser-worker
 description: Works in the user's signed-in browser. Use when a task has a web page.
 model: sonnet
-effort: high
+effort: medium
 color: blue
 ---
 
