@@ -1,6 +1,6 @@
 ---
 name: javascript-best-practices
-description: Use when writing, reviewing or refactoring JavaScript
+description: Use when a task has JavaScript
 ---
 
 # JavaScript Best Practices
