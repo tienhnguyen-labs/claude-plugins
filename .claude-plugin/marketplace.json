@@ -1,0 +1,33 @@
+{
+  "name": "tienhnguyen-labs",
+  "description": "Collection of Claude plugins",
+  "owner": { "name": "Tien H. Nguyen" },
+  "plugins": [
+    {
+      "name": "honeybee",
+      "source": "./plugins/honeybee",
+      "description": "Toolkit for daily work",
+      "dependencies": ["superpowers", "chrome-devtools"]
+    },
+    {
+      "name": "superpowers",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/obra/superpowers.git",
+        "path": "skills"
+      },
+      "skills": "./",
+      "description": "Skills for software projects"
+    },
+    {
+      "name": "chrome-devtools",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp.git",
+        "path": "skills"
+      },
+      "skills": "./",
+      "description": "Skills for web browsing"
+    }
+  ]
+}
