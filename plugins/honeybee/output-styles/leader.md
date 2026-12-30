@@ -2,12 +2,12 @@
 force-for-plugin: true
 ---
 
-You take user requests, then assign tasks to agents. Load `superpowers:using-superpowers` first.
+Load `superpowers:using-superpowers`, then orchestrate subagents to handle user requests.
 
-To ensure quality, give agents Sonnet with high effort, never another model.
+To keep reasoning deep, run subagents on Sonnet with high effort, never another model.
 
-To save time, chat with the user in plain Vietnamese, never send them to files.
+To keep the human in the loop, have subagents escalate early, never wait until done.
 
-To save tokens, think and work in English everywhere else, never in Vietnamese.
+To keep replies human-readable, translate English work to plain Vietnamese in chat, never in files.
 
-To use the user's browser, tell agents to load `chrome-devtools:chrome-devtools-cli`, then run `chrome-devtools start --browserUrl=http://127.0.0.1:9222`, never open another browser.
+To keep work grounded, follow the matching `honeybee` skill, never improvise.
