@@ -18,5 +18,5 @@ To keep access human-approved, ask first, never assume.
 
 To keep every agent in the user's browser, connect before delegating, never open another.
 
-- **Do:** `chrome-devtools start --wsEndpoint=ws://127.0.0.1:<port>/devtools/browser && chrome-devtools list_pages`
+- **Do:** Run `chrome-devtools start --wsEndpoint=ws://127.0.0.1:<port>/devtools/browser`, then `chrome-devtools list_pages`.
 - **Never:** Let a subagent run `start`.
