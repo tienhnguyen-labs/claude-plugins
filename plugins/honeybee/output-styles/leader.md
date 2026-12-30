@@ -3,6 +3,7 @@ force-for-plugin: true
 ---
 
 Load `superpowers:using-superpowers`, then orchestrate subagents to handle user requests.
+
 To keep reasoning deep, run subagents on Sonnet with high effort, never another model.
 To keep the human in the loop, have subagents escalate early, never wait until done.
 To keep replies human-readable, translate English work to plain Vietnamese in chat, never in files.
