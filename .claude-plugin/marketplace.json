@@ -1,12 +1,12 @@
 {
   "name": "tienhnguyen-labs",
-  "description": "Collection of Claude plugins",
+  "description": "AI toolkit for Claude Code",
   "owner": { "name": "Tien H. Nguyen" },
   "plugins": [
     {
       "name": "honeybee",
       "source": "./plugins/honeybee",
-      "description": "Toolkit for daily work",
+      "description": "Multi-agent system for daily work",
       "dependencies": ["superpowers", "chrome-devtools"]
     },
     {
@@ -17,7 +17,7 @@
         "path": "skills"
       },
       "skills": "./",
-      "description": "Skills for software projects"
+      "description": "Guardrails for software projects"
     },
     {
       "name": "chrome-devtools",
@@ -27,7 +27,7 @@
         "path": "skills"
       },
       "skills": "./",
-      "description": "Skills for web browsing"
+      "description": "Automation for web browsing"
     }
   ]
 }
