@@ -1,12 +1,12 @@
-# Claude Plugins for Daily Work
+# Agentic Workflows with Claude Code
 
-One command adds a toolkit to Claude Code.
+One command sets up your AI team.
 
 ## You need
 
 - Install Claude Code from [Anthropic](https://code.claude.com/docs/en/setup)
 
-## Install
+## 1. Install
 
 In your project, run:
 
@@ -14,8 +14,8 @@ In your project, run:
 claude plugin install honeybee --marketplace tienhnguyen-labs/claude-plugins --scope local
 ```
 
-> When it finishes, start Claude Code and ask for what you need
+> When it finishes, start Claude Code and send your first prompt
 
-## Feedback
+## 2. Feedback
 
 Questions or problems? [Open an issue](https://github.com/tienhnguyen-labs/claude-plugins/issues)
